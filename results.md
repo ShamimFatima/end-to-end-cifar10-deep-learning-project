@@ -3,18 +3,17 @@
 - Dataset: CIFAR-10
 - Training images: 10,000
 - Testing images: 10,000
-- Architecture: Two Conv2D layers with MaxPooling
+- Model: 2 Conv2D layers, MaxPooling, Dense layers
 - Epochs: 5
 - Optimizer: Adam
-- Final training accuracy: 0.5127
-- Test accuracy: 0.4626
-- Test loss: 1.5282
+- Final training accuracy: 0.5276
+- Test accuracy: 0.5052
+- Test loss: 1.3786
 
-## Accuracy
+## Accuracy Graph
+
 ![Accuracy](acc.png)
 
-## Loss
-![Loss](loss.png)
+## Loss Graph
 
-## Observation
-The model completed five training epochs. Test accuracy was below the target of 0.55. Further training and model tuning are recommended.
+![Loss](loss.png)
