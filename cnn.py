@@ -12,7 +12,7 @@ print("========== LOADING CIFAR-10 DATASET ==========")
 
 (x_train, y_train), (x_test, y_test) = cifar10.load_data()
 
-x_train, y_train = x_train[:10000], y_train[:10000]
+x_train, y_train = x_train[:20000], y_train[:20000]
 
 x_train = x_train.astype("float32") / 255.0
 x_test = x_test.astype("float32") / 255.0
@@ -46,7 +46,7 @@ print("\n========== TRAINING MODEL ==========")
 history = model.fit(
     x_train,
     y_train,
-    epochs=5,
+    epochs=10,
     batch_size=128,
     validation_data=(x_test, y_test),
     verbose=1
@@ -68,10 +68,10 @@ print("\n========== GENERATING RESULTS REPORT ==========")
 with open("results.md", "w") as f:
     f.write("# CIFAR-10 CNN Results\n\n")
     f.write("- Dataset: CIFAR-10\n")
-    f.write("- Training images: 10,000\n")
+    f.write("- Training images: 20,000\n")
     f.write("- Testing images: 10,000\n")
     f.write("- Model: 2 Conv2D layers, MaxPooling, Dense layers\n")
-    f.write("- Epochs: 5\n")
+    f.write("- Epochs: 10\n")
     f.write("- Optimizer: Adam\n")
     f.write(f"- Final training accuracy: {history.history['accuracy'][-1]:.4f}\n")
     f.write(f"- Test accuracy: {test_acc:.4f}\n")

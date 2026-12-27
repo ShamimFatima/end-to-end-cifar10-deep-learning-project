@@ -15,7 +15,7 @@ and the CIFAR-10 dataset.
 ## Dataset
 CIFAR-10 contains 60,000 color images across 10 classes.
 
-- Training subset: 10,000 images
+- Training subset: 20,000 images
 - Testing: 10,000 images
 - Image dimensions: 32 x 32 x 3
 - Classes: 10
@@ -41,7 +41,7 @@ CIFAR-10 contains 60,000 color images across 10 classes.
 ## Training Configuration
 - Optimizer: Adam
 - Loss: Sparse categorical crossentropy
-- Epochs: 5
+- Epochs: 10
 - Batch size: 128
 
 ## Project Files
